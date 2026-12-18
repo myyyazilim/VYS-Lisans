@@ -3,11 +3,20 @@
   "YeniSurumAktif": true,
   "EskiSurumleriKapat": false,
   "Mesaj": "Sistem aktif ve kullanima aciktir.",
-  "GuncellenmeTarihi": "2026-12-18 10:17:01",
+  "GuncellenmeTarihi": "2026-12-18 10:43:05",
   "YetkiliKullanici": "Yusuf Yorulmaz",
   "YasakliProgramlar": null,
   "YasakliMakineler": null,
-  "EklenenKullanicilar": [],
+  "EklenenKullanicilar": [
+    {
+      "AdSoyad": "Cevriye Sevinç",
+      "Unvan": "ebe",
+      "MuhasebeYetkilisiProgramYetkisi": false,
+      "BankaYetkisi": true,
+      "TetkikYetkisi": true,
+      "UzaktanEklendiMi": true
+    }
+  ],
   "CikarilanKullanicilar": [],
   "KullaniciAyarYetkileri": {
     "TestModuAcik": true,
