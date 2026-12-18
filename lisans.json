@@ -3,7 +3,7 @@
   "YeniSurumAktif": true,
   "EskiSurumleriKapat": false,
   "Mesaj": "Sistem aktif ve kullanima aciktir.",
-  "GuncellenmeTarihi": "2026-12-18 10:43:05",
+  "GuncellenmeTarihi": "2026-12-18 12:06:23",
   "YetkiliKullanici": "Yusuf Yorulmaz",
   "YasakliProgramlar": null,
   "YasakliMakineler": null,
@@ -34,9 +34,9 @@
   "BankaSurumNotu": "103 Gönderme Emri Kapatma 336.12.01 otomatik satır ekleme, Borç Kapama fazla tutar emanete alma ve Belgelerim\\VYS iyileştirmeleri.",
   "BankaSonSurumSha256": "",
   "BankaSonSurumBoyut": null,
-  "TetkikSonSurum": "v1.0.12",
+  "TetkikSonSurum": "v1.0.13",
   "TetkikIndirmeUrl": "https://github.com/myyyazilim/VYS-Lisans/releases/download/tetkik-guncel/VYS.TetkikKontrol.exe",
-  "TetkikSurumNotu": "Akıllı Mali Belge Öğrenme, CSP denklem çözücü ve çapraz mutabakat geliştirmeleri.",
-  "TetkikSonSurumSha256": "630520f94a0a23f518a62e2b29c4015abe48de7b37640fc6f00458921c003d52",
-  "TetkikSonSurumBoyut": 64099577
+  "TetkikSurumNotu": "OTOMATİK TARAMAYA SEÇENEKLER EKLENDİ İLK SAYFAYI TARA GİBİ YAVAŞ BİLGİSAYARLAR SADECE İLK SAYFAYI VEYA İLK 3 SAYFAYI TARATSIN DAHA HIZLI ÇALIŞIYOR",
+  "TetkikSonSurumSha256": "09c97b2ba9f956f0ed0a2b2142d638b212cf7f66fb4dc870ee3a702833817b84",
+  "TetkikSonSurumBoyut": 64104699
 }
