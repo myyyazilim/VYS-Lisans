@@ -3,7 +3,7 @@
   "YeniSurumAktif": true,
   "EskiSurumleriKapat": false,
   "Mesaj": "Sistem aktif ve kullanima aciktir.",
-  "GuncellenmeTarihi": "2026-12-18 12:06:23",
+  "GuncellenmeTarihi": "2026-12-18 14:15:04",
   "YetkiliKullanici": "Yusuf Yorulmaz",
   "YasakliProgramlar": null,
   "YasakliMakineler": null,
@@ -34,9 +34,9 @@
   "BankaSurumNotu": "103 Gönderme Emri Kapatma 336.12.01 otomatik satır ekleme, Borç Kapama fazla tutar emanete alma ve Belgelerim\\VYS iyileştirmeleri.",
   "BankaSonSurumSha256": "",
   "BankaSonSurumBoyut": null,
-  "TetkikSonSurum": "v1.0.13",
+  "TetkikSonSurum": "v1.0.14",
   "TetkikIndirmeUrl": "https://github.com/myyyazilim/VYS-Lisans/releases/download/tetkik-guncel/VYS.TetkikKontrol.exe",
-  "TetkikSurumNotu": "OTOMATİK TARAMAYA SEÇENEKLER EKLENDİ İLK SAYFAYI TARA GİBİ YAVAŞ BİLGİSAYARLAR SADECE İLK SAYFAYI VEYA İLK 3 SAYFAYI TARATSIN DAHA HIZLI ÇALIŞIYOR",
-  "TetkikSonSurumSha256": "09c97b2ba9f956f0ed0a2b2142d638b212cf7f66fb4dc870ee3a702833817b84",
-  "TetkikSonSurumBoyut": 64104699
+  "TetkikSurumNotu": "HIZLI TARAMA İÇİN MENÜ EKLENDİ, AVANS KAPAMA PENCERESİ EKLENDİ",
+  "TetkikSonSurumSha256": "b76d3a73e8909cfd8e3f1ea081060ee84068da5096d30f33b33213e2f3f9415d",
+  "TetkikSonSurumBoyut": 64155101
 }
