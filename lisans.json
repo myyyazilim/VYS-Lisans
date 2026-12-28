@@ -3,7 +3,7 @@
   "YeniSurumAktif": true,
   "EskiSurumleriKapat": false,
   "Mesaj": "Sistem aktif ve kullanima aciktir.",
-  "GuncellenmeTarihi": "2026-12-18 14:15:04",
+  "GuncellenmeTarihi": "2026-12-28 09:48:59",
   "YetkiliKullanici": "Yusuf Yorulmaz",
   "YasakliProgramlar": null,
   "YasakliMakineler": null,
@@ -29,14 +29,20 @@
     "AdimAdimOnayAcik": false,
     "VysdeGosterSecimiAcik": false
   },
-  "BankaSonSurum": "v3.3.0",
+  "BankaSonSurum": "v3.3.1",
   "BankaIndirmeUrl": "https://github.com/myyyazilim/VYS-Lisans/releases/download/banka-guncel/VYS.MuhasebeBanka.exe",
   "BankaSurumNotu": "103 Gönderme Emri Kapatma 336.12.01 otomatik satır ekleme, Borç Kapama fazla tutar emanete alma ve Belgelerim\\VYS iyileştirmeleri.",
-  "BankaSonSurumSha256": "",
-  "BankaSonSurumBoyut": null,
+  "BankaSonSurumSha256": "65ffa93c8ccf4b543f84c62c836646104f672c6720eddb3ecf4f79bd2b2caf44",
+  "BankaSonSurumBoyut": 55624201,
+  "BankaYamaUrl": "https://github.com/myyyazilim/VYS-Lisans/releases/download/banka-guncel/banka_yama.zip",
+  "BankaYamaSha256": "81bf8593ad2855f07494f27ef00909a96a1831189bc0018f55a8824aa6c42afa",
+  "BankaYamaBoyut": 930638,
   "TetkikSonSurum": "v1.0.14",
   "TetkikIndirmeUrl": "https://github.com/myyyazilim/VYS-Lisans/releases/download/tetkik-guncel/VYS.TetkikKontrol.exe",
   "TetkikSurumNotu": "HIZLI TARAMA İÇİN MENÜ EKLENDİ, AVANS KAPAMA PENCERESİ EKLENDİ",
   "TetkikSonSurumSha256": "b76d3a73e8909cfd8e3f1ea081060ee84068da5096d30f33b33213e2f3f9415d",
-  "TetkikSonSurumBoyut": 64155101
+  "TetkikSonSurumBoyut": 64155101,
+  "TetkikYamaUrl": "",
+  "TetkikYamaSha256": "",
+  "TetkikYamaBoyut": null
 }
